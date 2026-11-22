@@ -37,7 +37,7 @@ export default function Home({ homeRef, expRef }: HomeProps) {
           initial="hidden"
           animate="visible"
           viewport={pageEntryViewport}
-          src="/yo3.jpg"
+          src="/yo3.webp"
           alt="Adan Gonzalez Ceseña"
           className="order-1 rounded-full lg:max-w-[30vw] object-cover aspect-square size-52 lg:order-2 md:size-72 lg:size-110"
         />

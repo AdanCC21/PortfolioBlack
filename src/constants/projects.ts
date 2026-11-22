@@ -86,8 +86,8 @@ export const Projects: Project[] = [
         folder: "miniShop",
         tecs: [{ label: "Angular", img: { src: Icons.angular, alt: "Angular" } }, { label: "NestJs", img: { src: Icons.nestJs, alt: "NestJs" } }, { label: "OpenCode", img: { src: Icons.openCode, alt: "OpenCode" } }],
 
-        repo: "https://github.com/AdanCC21/miniShop_front",
-        page: "https://mini-shop-topaz.vercel.app",
+        repo: "https://github.com/AdanCC21/minishop.git",
+        page: "http://18.217.17.95/auth",
 
     },
     {
