@@ -32,15 +32,17 @@ export default function Home({ homeRef, expRef }: HomeProps) {
       </motion.div>
 
       <div className="relative flex w-full flex-col items-center gap-8 lg:flex-row lg:items-center lg:justify-between lg:gap-12">
-        <motion.img
-          variants={homeImageEntry}
-          initial="hidden"
-          animate="visible"
-          viewport={pageEntryViewport}
-          src="/yo3.webp"
-          alt="Adan Gonzalez Ceseña"
-          className="order-1 rounded-full lg:max-w-[30vw] object-cover aspect-square size-52 lg:order-2 md:size-72 lg:size-110"
-        />
+        <div className="flex order-1 lg:order-2 ">
+          <motion.img
+            variants={homeImageEntry}
+            initial="hidden"
+            animate="visible"
+            viewport={pageEntryViewport}
+            src="/yo3.webp"
+            alt="Adan Gonzalez Ceseña"
+            className="object-cover size-52 md:size-72 lg:size-110 rounded-full"
+          />
+        </div>
 
         <motion.div variants={listItemsContainer} initial="hidden" whileInView="show" viewport={pageEntryViewport} className="order-2 z-10 flex max-w-2xl w-full flex-col items-center text-center lg:order-1 lg:items-start lg:text-left">
           <motion.span variants={homeItemEntry} className="text-sm uppercase tracking-widest text-(--text-gray)">
